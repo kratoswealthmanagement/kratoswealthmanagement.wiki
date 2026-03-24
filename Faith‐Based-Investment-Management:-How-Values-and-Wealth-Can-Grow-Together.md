@@ -2,7 +2,7 @@ _**Faith-based investing allows individuals to grow their wealth while staying a
 
 ![Why-It-Matters](https://github.com/user-attachments/assets/b17cb4fe-2540-43e0-8344-aa94083d71b2)
 
-Understanding the Purpose Behind Faith-Based Investing
+**Understanding the Purpose Behind Faith-Based Investing**
 
 In today's world, people want to make sure their money is used in a way that's in line with what they believe in. **[Faith-Based Investment Management](https://kratoswealthmanagement.com/biblically-responsible-investing-strategies-az/)** is a way for people to grow their money while still being true to their values. This type of investing is not about making money; it is also about doing what is right. Many people do not want to invest in companies that do things that go against what they believe in.
 
